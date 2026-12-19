@@ -1,0 +1,16 @@
+node_modules/
+.env
+allure-results/
+allure-report/
+*.log
+apps/*.apk
+# Working docs are local-only, but Part A + bug screenshots are submission
+# deliverables and must stay in the repo.
+docs/*
+!docs/part-a-requirements-test-cases-bugs.md
+!docs/screenshots/
+docs/screenshots/*
+!docs/screenshots/.gitkeep
+!docs/screenshots/bug-*.png
+screenshots/
+test-report.html
