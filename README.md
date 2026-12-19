@@ -1,7 +1,7 @@
 # Senior QA Mobile Take-Home — Sauce Labs My Demo App (Android)
 
 Part A (requirements, test cases, bugs for Login & Checkout) lives in
-[`docs/part-a-requirements-test-cases-bugs.md`](docs/part-a-requirements-test-cases-bugs.md).
+[`docs/part-a-requirements-test-cases-bugs.md`](./part-a-requirements-test-cases-bugs.md).
 Part B automates TC1–TC5 plus bonus B1–B2 with **Appium + WebdriverIO + TypeScript**.
 
 ## Why this stack
